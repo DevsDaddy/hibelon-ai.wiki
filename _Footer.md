@@ -1,1 +1,1 @@
-![HIBELON AI](https://github.com/DevsDaddy/hibelon-ai/raw/main/repo/footer.jpg)
+[Home](https://github.com/DevsDaddy/hibelon-ai) | [Wiki](https://github.com/DevsDaddy/hibelon-ai/wiki) | [Discussions](https://github.com/DevsDaddy/hibelon-ai/discussions)
